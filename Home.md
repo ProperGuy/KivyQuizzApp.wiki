@@ -1,5 +1,5 @@
 Wrzucam Ci instrukcje jaką trzeba zrobić:
-#### [x] 1. Create **Esignum** account :
+#### 1. Create **Esignum** account :
 
 #### [ ] 1. Token (Strong Authentication Passcode) installation :
 1. Install **"VIP Access"** app on your smartphone (*this app is used as soft token generator*)
